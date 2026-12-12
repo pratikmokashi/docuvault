@@ -1,0 +1,17 @@
+# signing keys: never commit
+*.jks
+*.keystore
+*.p12
+
+# build output
+android/build/
+*.apk
+*.idsig
+
+# test artefacts
+tests/node_modules/
+tests/package*.json
+tests/ocr/
+tests/hard/
+__pycache__/
+.DS_Store
